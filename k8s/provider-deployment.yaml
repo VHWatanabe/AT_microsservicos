@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: provider-service
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: provider-service
+  template:
+    metadata:
+      labels:
+        app: provider-service
+    spec:
+      containers:
+        - name: provider-service
+          image: filmes-provider-service:1.0
+          ports:
+            - containerPort: 8081
+          env:
+            - name: SPRING_MONGODB_URI
+              value: mongodb://mongo-service:27017/filmesdb

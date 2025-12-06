@@ -1,0 +1,97 @@
+
+
+
+<!DOCTYPE html>
+<html id="htmlId">
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+  <title>Coverage Report > MovieService</title>
+  <style type="text/css">
+    @import "../../css/coverage.css";
+    @import "../../css/idea.min.css";
+  </style>
+  <script type="text/javascript" src="../../js/highlight.min.js"></script>
+  <script type="text/javascript" src="../../js/highlightjs-line-numbers.min.js"></script>
+</head>
+
+<body>
+<div class="content">
+<div class="breadCrumbs">
+Current scope:     <a href="../../index.html">all classes</a>
+    <span class="separator">|</span>
+    <a href="../index.html">com.movie.microservices.provider_service.service</a>
+</div>
+
+<h1>Coverage Summary for Class: MovieService (com.movie.microservices.provider_service.service)</h1>
+
+<table class="coverageStats">
+
+<tr>
+  <th class="name">Class</th>
+</tr>
+  <tr>
+    <td class="name">MovieService$MockitoMock$gkRiTQGQ</td>
+  </tr>
+  <tr>
+    <td class="name">MovieService$MockitoMock$gkRiTQGQ$auxiliary$dxfK2JfR</td>
+  </tr>
+  <tr>
+    <td class="name">MovieService$MockitoMock$gkRiTQGQ$auxiliary$hrhb42wb</td>
+  </tr>
+<tr>
+  <td class="name"><strong>Total</strong></td>
+</tr>
+</table>
+
+<br/>
+<br/>
+
+
+<pre>
+<code class="sourceCode" id="sourceCode">&nbsp;package com.movie.microservices.provider_service.service;
+&nbsp;
+&nbsp;import com.movie.microservices.provider_service.model.Movie;
+&nbsp;import reactor.core.publisher.Flux;
+&nbsp;import reactor.core.publisher.Mono;
+&nbsp;
+&nbsp;public interface MovieService {
+&nbsp;
+&nbsp;    Flux&lt;Movie&gt; findAll();
+&nbsp;
+&nbsp;    Mono&lt;Movie&gt; findById(String id);
+&nbsp;
+&nbsp;    Flux&lt;Movie&gt; findByGenre(String genre);
+&nbsp;
+&nbsp;    Mono&lt;Movie&gt; create(Movie movie);
+&nbsp;
+&nbsp;    Mono&lt;Movie&gt; update(String id, Movie movie);
+&nbsp;
+&nbsp;    Mono&lt;Void&gt; delete(String id);
+&nbsp;}
+</code>
+</pre>
+</div>
+
+<script type="text/javascript">
+(function() {
+    var msie = false, msie9 = false;
+    /*@cc_on
+      msie = true;
+      @if (@_jscript_version >= 9)
+        msie9 = true;
+      @end
+    @*/
+
+    if (!msie || msie && msie9) {
+      hljs.highlightAll()
+      hljs.initLineNumbersOnLoad();
+    }
+})();
+</script>
+
+<div class="footer">
+    
+    <div style="float:right;">generated on 2025-12-06 01:06</div>
+</div>
+</body>
+</html>

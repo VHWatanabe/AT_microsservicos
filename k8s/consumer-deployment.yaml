@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: consumer-service
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: consumer-service
+  template:
+    metadata:
+      labels:
+        app: consumer-service
+    spec:
+      containers:
+        - name: consumer-service
+          image: filmes-consumer-service:1.0
+          ports:
+            - containerPort: 8082
+          env:
+            - name: PROVIDER_URL
+              value: http://provider-service:8081
